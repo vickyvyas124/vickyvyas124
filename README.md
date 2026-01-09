@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi World! 👋
 
 <!--
 **vickyvyas124/vickyvyas124** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -13,4 +13,8 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+--> 
+Aspiring Data Analyst with a strong interest in data-driven insights.  
+Skilled in Excel, SQL, and Power BI, and currently learning Python (Pandas, NumPy), Tableau, and basic Machine Learning.  
+Building beginner-level data analysis and visualization projects to strengthen practical skills.
+
